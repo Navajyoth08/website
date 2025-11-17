@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Property Video Maker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./web.css">
+
+    <!-- Icons for share buttons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="fancy-header">
+        <div class="logo">
+            <img src="./image/BPV_logo_with_name_black_bg_white_letter.png"
+                alt="Property">
+        </div>
+    
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+    
+            <a href="#signin" class="btn-signin fancy-nav-btn">
+                Sign In <span class="arrow">→</span>
+            </a>
+        </nav>
+    </header>
+    
+
+    <!-- Hero Section -->
+    <section class="hero fancy-hero" id="home">
+        <h1>Create Stunning Real Estate Videos in Minutes</h1>
+        <p>AI-powered property video maker for realtors</p>
+        <a href="#how-it-works" class="cta fancy-btn">Get Started Free</a>
+    </section>
+    
+    <section id="how-it-works">
+        <h2>How It Works</h2>
+    
+        <div class="steps">
+            <div class="card fancy-card">
+                <h3>Step 1</h3>
+                <p>Paste your property link or upload photos + details</p>
+            </div>
+    
+            <div class="card fancy-card">
+                <h3>Step 2</h3>
+                <p>Choose voice, music, and branding</p>
+            </div>
+    
+            <div class="card fancy-card">
+                <h3>Step 3</h3>
+                <p>Generate & preview video → export / download</p>
+            </div>
+        </div>
+    
+        <!-- Create Video Button -->
+        <div style="text-align:center; margin-top:40px;">
+            <a href="#create-video" class="create-btn fancy-btn">Create a Property Video</a>
+        </div>
+    
+        <div class="highlight-card fancy-card">
+            <h3>Publish on Social Media</h3>
+            <p>Share your property video with a single click.</p>
+            <a href="#publish" class="highlight-btn fancy-btn">Publish Now</a>
+        </div>
+        
+
+
+    </section>
+
+
+    <!-- Features -->
+  
+    <section id="features">
+        <h2>Features & Benefits</h2>
+    
+        <div class="features">
+            <div class="card fancy-card">
+                <h3>Accelerate Marketing</h3>
+                <p>Boost your property marketing timeline with AI-powered videos.</p>
+            </div>
+    
+            <div class="card fancy-card">
+                <h3>Custom Branding & Voice</h3>
+                <p>Add your brand and professional voiceovers to videos.</p>
+            </div>
+    
+            <div class="card fancy-card">
+                <h3>Cost-efficient Production</h3>
+                <p>Create high-quality videos without hiring a full team.</p>
+            </div>
+    
+            <div class="card fancy-card">
+                <h3>Optimized Formats</h3>
+                <p>Videos ready for social media, both vertical & horizontal formats.</p>
+            </div>
+        </div>
+    </section>
+    
+
+
+    <!-- FAQ -->
+    <section id="faq">
+        <h2>FAQ</h2>
+    
+        <div class="faq">
+            <div class="faq-item">
+                <h4>How long does video generation take? <span>+</span></h4>
+                <p>Typically 1-5 minutes depending on the number of images and length of script.</p>
+            </div>
+    
+            <div class="faq-item">
+                <h4>Can I add my branding and logo? <span>+</span></h4>
+                <p>Yes! You can customize videos with your logo, colors, and voiceovers.</p>
+            </div>
+    
+            <div class="faq-item">
+                <h4>Is there a social media share option? <span>+</span></h4>
+                <p>Yes, our all-in-one share button lets you share videos across major digital markets.</p>
+            </div>
+        </div>
+        <script>
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.addEventListener('click', () => {
+                    const p = item.querySelector('p');
+                    const icon = item.querySelector('span');
+            
+                    p.style.display = p.style.display === 'block' ? 'none' : 'block';
+                    icon.textContent = icon.textContent === '+' ? '-' : '+';
+                });
+            });
+            </script>
+            
+    
+    </section>
+    
+
+
+
+    <!-- Footer -->
+
+
+
+    <footer class="fancy-footer">
+        <div class="footer-container">
+            
+            <div class="footer-brand">
+                <h2>About</h2>
+                <p>
+                    At BookPropertyVisit, we simplify the property buying and selling experience by connecting genuine
+                    buyers and sellers — fast, reliably, and transparently. <br><br>
+                    Buyers enjoy 0% commission, and sellers pay only after conversion. We simplify real estate with free
+                    access to trusted service providers and easy property visit bookings.
+                </p>
+            </div>
+    
+            <div class="footer-links">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#About Us">About Us</a></li>
+                    <li><a href="#Listing">Listing</a></li>
+                    <li><a href="#Our Blog">Our Blog</a></li>
+                    <li><a href="#Contact Us">Contact Us</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>Email: support@propvidai.com</p>
+                <p>Phone: +91 9876543210</p>
+    
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+    
+        </div>
+    
+        <div class="footer-bottom">
+            <p>&copy; Mexilet Technologies Pvt Ltd | 2025 All Rights Reserved  
+            • Terms of Service • Privacy Policy</p>
+        </div>
+    </footer>
+    
+
+</body>
+
+</html>

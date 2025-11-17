@@ -1,0 +1,775 @@
+ /* Reset & Fonts */
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f9f9f9;
+}
+
+/* Header */
+header {
+    background: #fff;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+header .logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+header nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #1f2937;
+    font-weight: 600;
+}
+
+header nav a:hover {
+    color: #3b82f6;
+}
+
+
+
+/* Hero Section */
+.hero {
+    padding: 100px 50px;
+    background: linear-gradient(135deg, #3b82f6, #06b6d4);
+    color: #fff;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.hero .cta {
+    padding: 15px 35px;
+    background: #fff;
+    color: #3b82f6;
+    font-weight: 600;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero .cta:hover {
+    background: #e0e7ff;
+}
+
+/* Sections */
+section {
+    padding: 80px 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: #1f2937;
+}
+
+.steps,
+.features,
+.testimonials,
+.faq {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    flex: 1;
+    min-width: 250px;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #3b82f6;
+}
+
+.card p {
+    color: #555;
+}
+
+
+
+/* FAQ */
+.faq-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.faq-item h4 {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.faq-item p {
+    display: none;
+    color: #555;
+}
+
+.faq-item.active p {
+    display: block;
+}
+
+/* Footer */
+footer {
+    background: #1f2937;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #3b82f6;
+}
+
+/* Share Button */
+.share-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 25px;
+    background: #3b82f6;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.share-btn:hover {
+    background: #2563eb;
+}
+
+.share-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.share-icons a {
+    color: #fff;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.share-icons a:hover {
+    color: #fde68a;
+}
+
+/* Responsive */
+@media (max-width:768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .steps,
+    .features,
+    .testimonials,
+    .faq {
+        flex-direction: column;
+    }
+}
+
+footer {
+    background: #1f2937;
+    color: #fff;
+    padding: 50px 20px 20px 20px;
+    font-size: 0.9rem;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    gap: 30px;
+}
+
+.footer-brand h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #3b82f6;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #3b82f6;
+}
+
+.footer-contact p {
+    margin-bottom: 10px;
+}
+
+.footer-social a {
+    color: #fff;
+    margin-right: 15px;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    color: #3b82f6;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.85rem;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+}
+
+/* Responsive */
+@media(max-width:768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-social {
+        justify-content: center;
+    }
+}
+.create-btn {
+display: inline-block;
+background: #3b82f6;       /* Blue color */
+color: #fff;
+padding: 15px 35px;
+border-radius: 50px;
+font-weight: 600;
+font-size: 1.1rem;
+text-decoration: none;
+transition: all 0.3s ease;
+}
+
+.create-btn:hover {
+background: #2563eb;       /* Darker on hover */
+transform: translateY(-2px);
+}
+.highlight-card {
+    padding: 30px;
+    margin: 40px auto;
+    text-align: center;
+    max-width: 500px;
+    background: #f7faff;
+    border-radius: 12px;
+    border: 1px solid #dce9ff;
+}
+
+.highlight-btn {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 12px 28px;
+    background: #1877f2;
+    color: white;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.fancy-card {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.fancy-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.fancy-card h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 10px;
+}
+
+.fancy-card p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Stylish Gradient Button */
+.fancy-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #4F46E5, #7C3AED);
+    color: #fff;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(79,70,229,0.3);
+}
+
+.fancy-btn:hover {
+    background: linear-gradient(135deg, #4338CA, #6D28D9);
+    box-shadow: 0 6px 18px rgba(79,70,229,0.5);
+    transform: translateY(-3px);
+}
+/* Section Title */
+#features h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #111;
+}
+
+/* Feature Grid */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* Stylish Card */
+.fancy-card {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 18px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.fancy-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.fancy-card h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.fancy-card p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.5;
+}
+/* Section Title */
+#faq h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 35px;
+    color: #111;
+}
+
+/* FAQ Container */
+.faq {
+    max-width: 750px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* FAQ Item Stylish */
+.faq-item {
+    background: #ffffff;
+    padding: 20px 25px;
+    border-radius: 18px;
+    border: 1px solid rgba(0,0,0,0.08);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Question Title */
+.faq-item h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #222;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Expand Icon */
+.faq-item h4 span {
+    font-size: 1.4rem;
+    color: #7C3AED;
+    transition: transform 0.3s ease;
+}
+
+/* Hidden Answer */
+.faq-item p {
+    margin-top: 10px;
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.5;
+    display: none;
+}
+/* Section Title */
+#how-it-works h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #111;
+}
+
+/* Steps Grid */
+.steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* Reuse fancy card style */
+.fancy-card {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 18px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.fancy-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.fancy-card h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.fancy-card p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Stylish Primary Button */
+.fancy-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #4F46E5, #7C3AED);
+    color: #fff;
+    border-radius: 40px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(79,70,229,0.3);
+    font-size: 1rem;
+}
+
+.fancy-btn:hover {
+    background: linear-gradient(135deg, #4338CA, #6D28D9);
+    box-shadow: 0 6px 18px rgba(79,70,229,0.5);
+    transform: translateY(-3px);
+}
+/* Hero Section */
+.fancy-hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(135deg, #f8f9ff, #ffffff);
+    border-radius: 20px;
+    max-width: 1000px;
+    margin: 0 auto 60px auto;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+/* Hero Hover Lift (subtle premium effect) */
+.fancy-hero:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 55px rgba(0,0,0,0.12);
+}
+
+/* Hero Title */
+.fancy-hero h1 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: #111;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+/* Subtitle */
+.fancy-hero p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* CTA Button (reuse fancy-btn design) */
+.fancy-btn {
+    display: inline-block;
+    padding: 14px 32px;
+    background: linear-gradient(135deg, #4F46E5, #7C3AED);
+    color: #fff;
+    border-radius: 40px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 18px rgba(79,70,229,0.3);
+    font-size: 1rem;
+}
+
+.fancy-btn:hover {
+    background: linear-gradient(135deg, #4338CA, #6D28D9);
+    box-shadow: 0 10px 28px rgba(79,70,229,0.45);
+    transform: translateY(-3px);
+}
+/* Fancy Header */
+.fancy-header {
+    width: 100%;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #ffffffcc; /* light glass effect */
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 0 6px 22px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 15px;
+    z-index: 1000;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover lift effect */
+.fancy-header:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 32px rgba(0,0,0,0.12);
+}
+
+/* Logo */
+.fancy-header .logo img {
+    width: 230px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Nav Links */
+.nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links a {
+    font-size: 1rem;
+    color: #333;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #4F46E5;
+}
+
+/* Sign-In Button Stylish */
+.fancy-nav-btn {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #4F46E5, #7C3AED);
+    color: #fff !important;
+    border-radius: 30px;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(79,70,229,0.35);
+    transition: all 0.3s ease;
+}
+
+.fancy-nav-btn:hover {
+    background: linear-gradient(135deg, #4338CA, #6D28D9);
+    box-shadow: 0 6px 18px rgba(79,70,229,0.55);
+    transform: translateY(-2px);
+}
+
+/* Arrow */
+.fancy-nav-btn .arrow {
+    margin-left: 6px;
+    font-size: 1.1rem;
+}
+/* Footer Wrapper */
+.fancy-footer {
+    background: #ffffff;
+    padding: 60px 40px 30px;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+    margin-top: 80px;
+    box-shadow: 0 -6px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* Footer Grid */
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+/* Titles */
+.footer-container h2,
+.footer-container h3 {
+    color: #111;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Footer Text */
+.footer-brand p {
+    color: #555;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* Footer Links */
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+    text-decoration: none;
+    color: #444;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: #4F46E5;
+    padding-left: 5px;
+}
+
+/* Contact Section */
+.footer-contact p {
+    color: #555;
+    margin-bottom: 8px;
+}
+
+/* Social Icons */
+.footer-social {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.footer-social a {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #4F46E5, #7C3AED);
+    color: #fff;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(79,70,229,0.3);
+}
+
+.footer-social a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(79,70,229,0.4);
+}
+
+/* Bottom Section */
+.footer-bottom {
+    text-align: center;
+    padding-top: 15px;
+    border-top: 1px solid rgba(0,0,0,0.08);
+}
+
+.footer-bottom p {
+    color: #666;
+    font-size: 0.9rem;
+}
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    justify-items: center;
+}
