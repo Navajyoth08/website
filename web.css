@@ -773,3 +773,32 @@ transform: translateY(-2px);
     gap: 25px;
     justify-items: center;
 }
+.fancy-header {
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* logo left, menu center, button right */
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Center the menu */
+.nav-links {
+    display: flex;
+    gap: 35px;
+    margin: 0 auto;         /* pushes menu to center */
+    justify-content: center;
+    align-items: center;
+}
+
+/* Sign-in button stays right */
+.btn-signin {
+    padding: 8px 18px;
+}
+
+.logo img {
+    width: 180px;
+}
